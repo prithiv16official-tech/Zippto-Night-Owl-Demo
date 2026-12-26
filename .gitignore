@@ -1,0 +1,61 @@
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache and generated tooling artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Credentials and environment variants (publish ONLY the empty template)
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.key
+*.pem
+*.p12
+*.pfx
+*.kdbx
+
+# All local input data and generated analysis artifacts are PRIVATE.
+# IMPORTANT: ignore rules do not untrack previously committed files or erase history.
+data/
+reports/
+notebooks/
+cost_sheet.json
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.xlsx
+*.xls
+*.duckdb
+*.duckdb.*
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+*.zip
+*.7z
+*.rar
+*.tar.gz
+*.pdf
+*.log
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
